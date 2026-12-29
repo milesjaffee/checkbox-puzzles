@@ -23,15 +23,6 @@ export default function Footer() {
             {t('footer.github')}{" "}
           </a>
           {" "}|{" "}
-          <a
-            className="flex items-center transition-all hover:text-neutral-800 mx-2 h-7"
-            rel="noopener noreferrer"
-            target="_blank"
-            href="https://vercel.com/home"
-          >
-            {t('footer.vercel')}{" "}
-          </a>
-          {" "}|{" "}
           <a className="flex items-center transition-all hover:text-neutral-800 mx-2 h-7"
           rel="noopener noreferrer"
           target="_blank"
