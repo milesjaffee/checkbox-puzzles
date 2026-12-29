@@ -5,10 +5,8 @@ import { Navbar } from '@/app/components/nav'
 import Footer from '@/app/components/footer'
 import React from 'react';
 import { I18nProviderClient } from "@/locales/client";
-import { SessionProvider } from 'next-auth/react';
 import { Analytics } from "@vercel/analytics/next";
 import LoginLogoutButton from "@/app/components/loginlogout";
-import { supabase} from "@/lib/supabaseClient";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -56,6 +54,7 @@ export default function SubLayout({
         <meta name="description" content="Checkbox Nightmare, Created by Miles Jaffee" />
         <meta name="keywords" content="checkbox, nightmare, puzzle, game, miles jaffee" />
         <meta name="author" content="Miles Jaffee" />
+        <meta name="google-site-verification" content="Q2NCVJZOLlgJxzeMxTKh5gA3Y7ENcS73NqM-haQTFBc" />
         <link rel="icon" href="/favicon.ico" />
         <title>Checkbox Nightmare</title>
       </head>
@@ -63,12 +62,13 @@ export default function SubLayout({
         className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto"
         style={{
           background: `repeating-linear-gradient(
-            0deg,
+            35deg,
             #FFF7E4,
-            #f0e053 12px
+            #f0e053,
+              #f2d212 1000px
         )`,
-      backgroundSize: "100% 200px",
-      animation: "scrollBackground 20s linear infinite",
+      backgroundSize: "100% 650px",
+      animation: "scrollBackground 100s linear infinite",
       }}
       >
         <style>

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { localeKeys } from '@/locales';
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // Safe exclusions for all API routes and known assets
@@ -10,6 +10,7 @@ export function middleware(request: NextRequest) {
     pathname.startsWith("/.well-known") ||
     pathname.startsWith("/_next") ||
     pathname.startsWith("/favicon.ico") ||
+    pathname.startsWith("/google") ||
     pathname.match(/\.(ico|png|jpg|jpeg|webp|svg|css|js)$/)
   ) {
     return NextResponse.next();
